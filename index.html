@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Kelas X TJKT 2</title>  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#333;
+    }
+
+    header{
+      background:linear-gradient(135deg,#004aad,#00b4ff);
+      color:white;
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+    }
+
+    nav{
+      background:#00337a;
+      padding:15px;
+      text-align:center;
+      position:sticky;
+      top:0;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:30px auto;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      margin-bottom:25px;
+      border-radius:18px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .card h2{
+      color:#004aad;
+      margin-bottom:20px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:10px;
+    }
+
+    table th, table td{
+      border:1px solid #ccc;
+      padding:12px;
+      text-align:left;
+    }
+
+    table th{
+      background:#004aad;
+      color:white;
+    }
+
+    table tr:nth-child(even){
+      background:#f2f2f2;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:15px;
+      box-shadow:0 3px 8px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.03);
+    }
+
+    .upload-box{
+      margin-top:20px;
+      padding:20px;
+      background:#eef5ff;
+      border-radius:12px;
+      text-align:center;
+    }
+
+    footer{
+      background:#00337a;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+
+    button{
+      background:#004aad;
+      color:white;
+      border:none;
+      padding:12px 20px;
+      border-radius:10px;
+      cursor:pointer;
+      margin-top:15px;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#001f4d;
+    }
+  </style></head>
+<body><header>
+  <h1>X TJKT 2</h1>
+  <p>Teknik Jaringan Komputer dan Telekomunikasi</p>
+</header><nav>
+  <a href="#tentang">Tentang</a>
+  <a href="#absen">Daftar Absen</a>
+  <a href="#jadwal">Jadwal</a>
+  <a href="#struktur">Struktur</a>
+  <a href="#gallery">Gallery</a>
+</nav><div class="container">  <div class="card" id="tentang">
+    <h2>Tentang Kelas</h2>
+    <p>
+      Selamat datang di website resmi kelas X TJKT 2.
+      Website ini dibuat karna gabut website ini menampilkan daftar siswa,
+      galeri kenangan sekolah, dan informasi kelas.
+    </p><button onclick="salam()">Klik Disini</button>
+
+  </div>  <div class="card" id="absen">
+    <h2>Daftar Absen Siswa</h2><table>
+  <tr>
+    <th>No Absen</th>
+    <th>Nama Siswa</th>
+  </tr>
+
+  <tr><td>1</td><td>AGNES YUNI WIDYARINI</td></tr>
+  <tr><td>2</td><td>AHMAD ILHAM ARUFI</td></tr>
+  <tr><td>3</td><td>ALFIE MISFA AULIA</td></tr>
+  <tr><td>4</td><td>ANGEL RISMAWARDANIY AL FATIHAH ROZANIY</td></tr>
+  <tr><td>5</td><td>ANILA MALIYANTI</td></tr>
+  <tr><td>6</td><td>AULIA NURPRATAMA</td></tr>
+  <tr><td>7</td><td>AULIA SILSIA BELLA</td></tr>
+  <tr><td>8</td><td>BERLIANA APRILLIYANI</td></tr>
+  <tr><td>9</td><td>DEWA PRATAMA</td></tr>
+  <tr><td>10</td><td>ERILSA ANGEL INKA DESTYA</td></tr>
+  <tr><td>11</td><td>EVITA ZAHRA</td></tr>
+  <tr><td>12</td><td>FARA AYU PRATIWI</td></tr>
+  <tr><td>13</td><td>HANOUF HAYATUL HIDAYAH</td></tr>
+  <tr><td>14</td><td>HYLDA MAFTUKHA RAHMA</td></tr>
+  <tr><td>15</td><td>IANATUL MAULA NISAK</td></tr>
+  <tr><td>16</td><td>ILMA KHOIRINA SHIFA</td></tr>
+  <tr><td>17</td><td>MASRIFAH</td></tr>
+  <tr><td>18</td><td>MEGA NUR MELAN SARI</td></tr>
+  <tr><td>19</td><td>MELIANA OKTAVIA SAFITRI</td></tr>
+  <tr><td>20</td><td>MUHAMMAD ALIF AQILAH AL BAIHAQI</td></tr>
+  <tr><td>21</td><td>MUHAMMAD AQBIL BAIHAQI</td></tr>
+  <tr><td>22</td><td>MUHAMMAD FARRAS AL FARUQ</td></tr>
+  <tr><td>23</td><td>MUHAMMAD HADI</td></tr>
+  <tr><td>24</td><td>MUHAMMAD RIZKI SAPUTRA</td></tr>
+  <tr><td>25</td><td>NAJWA ZIADHATUL KAMILA</td></tr>
+  <tr><td>26</td><td>NINDA RAHMATUN NAYLA</td></tr>
+  <tr><td>27</td><td>NISAAUL QAYYUMAH</td></tr>
+  <tr><td>28</td><td>QINARULYA PUTRI ANDHIENTYSA</td></tr>
+  <tr><td>29</td><td>REHAN ISHAR PRATAMA</td></tr>
+  <tr><td>30</td><td>RHEA ARMELITA</td></tr>
+  <tr><td>31</td><td>SINTA FAZA HUSNAYA</td></tr>
+  <tr><td>32</td><td>SYAHRIL SYAROF</td></tr>
+  <tr><td>33</td><td>SYIFA KHOIRUN NISA</td></tr>
+  <tr><td>34</td><td>ULYA TALTHIF ATHIYYAH</td></tr>
+  <tr><td>35</td><td>ZASKIA PUTRI JASMINNE</td></tr>
+  <tr><td>36</td><td>ZULFI ZUMALA ANDRIYANI</td></tr>
+
+</table>
+
+  </div>  <div class="card" id="struktur">
+    <h2>Struktur Organisasi Kelas</h2><p>Struktur organisasi kelas X TJKT 2.</p>
+
+<div style="margin-top:20px; line-height:2;">
+  <p><b>Wali Kelas :</b> Siti Umamik S.Pd</p>
+  <p><b>Ketua Kelas :</b> Syahril Syarof</p>
+  <p><b>Wakil Ketua :</b> Ahmad Ilham Arufi</p>
+  <p><b>Sekretaris 1 :</b> Fara Ayu Pratiwi</p>
+  <p><b>Sekretaris 2 :</b> Aulia Nur Pratama</p>
+  <p><b>Bendahara 1 :</b> Mega Nur Melan Sari</p>
+  <p><b>Bendahara 2 :</b> Agnes Yuni Widyarini</p>
+</div>
+
+  </div>  <div class="card" id="jadwal">
+    <h2>Jadwal Pelajaran Semester Genap 2025/2026</h2><h3 style="margin-bottom:15px;color:#00337a;">Jadwal A</h3>
+
+<table>
+  <tr>
+    <th>Hari</th>
+    <th>Mata Pelajaran</th>
+  </tr>
+  <tr><td>Senin</td><td>UPC, SBD, PP, PABP, BJW</td></tr>
+  <tr><td>Selasa</td><td>MTK, BING, SEJ, PP</td></tr>
+  <tr><td>Rabu</td><td>OR, PABP, SBD, BING</td></tr>
+  <tr><td>Kamis</td><td>MTK, BJW, BIND</td></tr>
+  <tr><td>Jumat</td><td>K/B, BIND, SEJ</td></tr>
+</table>
+
+<h3 style="margin:30px 0 15px;color:#00337a;">Jadwal B</h3>
+
+<table>
+  <tr>
+    <th>Hari</th>
+    <th>Mata Pelajaran</th>
+  </tr>
+  <tr><td>Senin</td><td>UPC, BK, INF</td></tr>
+  <tr><td>Selasa</td><td>DDTJKT</td></tr>
+  <tr><td>Rabu</td><td>OR, IPAS</td></tr>
+  <tr><td>Kamis</td><td>DDTJKT</td></tr>
+  <tr><td>Jumat</td><td>K/B, IPAS</td></tr>
+</table>
+
+  </div>  <div class="card" id="gallery">
+    <h2>Gallery Kenangan Sekolah</h2><div class="gallery">
+  <img src="oalah.jfif" alt="Foto Kenangan Kartini">
+  <img src="bih.jfif"alt="Foto Kenangan Kartini">
+  <img src="tro.jfif" alt="foto1">
+  <img src="beh.jfif" alt="foto2">
+  <img src="jiwo.jfif" alt="foto3">
+  <img src="boh.jfif" alt="foto4">
+</div>
+
+  </div></div><div class="card">
+    <h2>Sosial Media Kelas</h2><p><b>Instagram :</b> @x.tjktetwo_</p>
+<p><b>TikTok :</b> @TEJEKATE02</p>
+
+  </div><footer>
+  <p>© 2026 Website Kelas X TJKT 2 | Dibuat oleh Ahmad Ilham Arufi</p>
+</footer><script>
+  function salam(){
+    alert('Selamat datang di Website Kelas X TJKT 2 silahkan di lihat lihat ya,oh ya website ini di buat karna saya gabut ya jadi jangan berharap lebih,terimakasih.');
+  }
+</script></body>
+</html>
